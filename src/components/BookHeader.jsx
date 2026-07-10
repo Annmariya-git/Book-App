@@ -14,6 +14,7 @@ export const BookHeader = () => {
         <a class="nav-link" href="/">AddBook</a>
         <a class="nav-link" href="/search">SearchBook</a>
         <a class="nav-link" href="/Delete">DeleteBook</a>
+        <a class="nav-link" href="/View">ViewBook</a>
       </div>
     </div>
   </div>

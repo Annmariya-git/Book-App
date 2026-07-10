@@ -6,19 +6,21 @@ import './App.css'
 import AddBook from './components/AddBook'
 import SearchBook from './components/SearchBook'
 import DeleteBook from './components/DeleteBook'
-import { BrowserRouter, Route, Router } from 'react-router-dom'
-
+import { BrowserRouter, Route, Router, Routes } from 'react-router-dom'
+import { BookHeader } from './components/BookHeader'
+import ViewBooks from './components/ViewBook'
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
       <BrowserRouter>
-      <Router>
+      <Routes>
         <Route path='/' element={<AddBook/>} />
         <Route path='/Search' element={<SearchBook/>} />
         <Route path='/Delete' element={<DeleteBook/>} />
-      </Router>
+        <Route path='/View' element={<ViewBooks/>} />
+      </Routes>
       </BrowserRouter>
     </>
   )
