@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 export const BookHeader = () => {
   return (
@@ -11,10 +12,10 @@ export const BookHeader = () => {
     </button>
     <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
       <div class="navbar-nav">
-        <a class="nav-link" href="/">AddBook</a>
-        <a class="nav-link" href="/search">SearchBook</a>
-        <a class="nav-link" href="/Delete">DeleteBook</a>
-        <a class="nav-link" href="/View">ViewBook</a>
+        <Link class="nav-link" to="/">AddBook</Link>
+        <Link class="nav-link" to="/search">SearchBook</Link>
+        <Link class="nav-link" to="/Delete">DeleteBook</Link>
+        <Link class="nav-link" to="/View">ViewBook</Link>
       </div>
     </div>
   </div>
